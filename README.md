@@ -11,47 +11,58 @@ Treasure to win.
 - A terminal or command prompt
 - Visual Studio or Visual Studio Code (optional)
 
-To confirm that the .NET SDK is installed, run:
+Open Command Prompt (CMD), then confirm that the .NET SDK is installed:
 
-```powershell
+```cmd
 dotnet --version
 ```
 
 The reported version should support the `net11.0` target framework.
 
+## Open the project in CMD
+
+Change to the project directory first:
+
+```cmd
+cd /d C:\Users\jaysa\ADVENTURE_GAME_COMP\Adventure_Game_COMP
+```
+
+If you already downloaded the project to a different location, replace the path
+with the folder that contains `Adventure_Game_COMP.csproj`.
+
 ## Build
 
-From the repository root, restore dependencies and build the game:
+From the project directory, restore dependencies and build the game:
 
-```powershell
+```cmd
 dotnet restore
 dotnet build
 ```
 
 To make a release build instead:
 
-```powershell
+```cmd
 dotnet build -c Release
 ```
 
 ## Run
 
-Run the game directly from the repository root:
+Run the game directly from the project directory:
 
-```powershell
+```cmd
 dotnet run
 ```
 
 You can also build the game first and run the executable:
 
-```powershell
+```cmd
 dotnet run --project Adventure_Game_COMP.csproj
 ```
 
 Or run the generated executable:
 
-```powershell
-.\bin\Debug\net11.0\Adventure_Game_COMP.exe
+```cmd
+bin\Debug\net11.0\Adventure_Game_COMP.exe
 ```
 
 In Visual Studio, open `Adventure_Game_COMP.slnx`, set
@@ -80,8 +91,8 @@ room: in darkness, a Grue may defeat you.
 
 ## Run the tests
 
-From the repository root:
+From the project directory:
 
-```powershell
+```cmd
 dotnet test tests\AdventureGame.Tests\AdventureGame.Tests.csproj
 ```
