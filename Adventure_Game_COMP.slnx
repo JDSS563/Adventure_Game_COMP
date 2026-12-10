@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Adventure_Game_COMP.csproj" />
+  <Project Path="tests/AdventureGame.Tests/AdventureGame.Tests.csproj" />
+</Solution>
